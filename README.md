@@ -39,6 +39,10 @@ Shortest path, unreachable goal, invalid goal and same-cell cases.
 
 Run locally: `python -m unittest discover -v`.
 
+## Interactive planning lab
+
+Open `index.html` in a browser. Toggle obstacle cells, choose A*, Dijkstra or BFS, and compare path length, expanded cells and measured browser runtime. The browser uses an independent JavaScript implementation on a uniform-cost grid; Python A* tests do not validate the browser algorithms. Dijkstra and BFS have equivalent path costs on this grid.
+
 ## Next steps
 
 Add measured performance and an independently reviewed demonstration before claiming production readiness.
