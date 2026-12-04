@@ -50,3 +50,7 @@ Add measured performance and an independently reviewed demonstration before clai
 ---
 
 [JVP / Engineering portfolio](https://github.com/JVP11)
+
+## Reproducible benchmark
+
+Run `python benchmark.py --size 60 --cases 20 --seed 42`. A seeded obstacle-grid workload compares A* with an independent BFS reference, validates shortest-path cost agreement and reports platform, reachable case count and median wall time. `python -m unittest discover -v` includes a small benchmark regression. Results depend on the machine; no fixed speedup is claimed.
