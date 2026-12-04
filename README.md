@@ -1,21 +1,40 @@
+![VECTOR — A* PATH PLANNING](assets/header.svg)
+
 # VECTOR
 
-**Grid-based A* path planning** · Engineering Labs / JVP
+A four-connected binary-grid path planner with Manhattan-distance heuristic and priority-queue frontier. Returns a shortest path for a valid reachable start and goal.
 
-## Overview
+**Stack:** Python / heapq · **Stage:** Educational prototype · **Origin:** AI-assisted engineering lab
 
-Grid-based A* path planning. This is a small educational prototype developed with AI assistance; it is not a production-certified system.
+## Architecture
+
+```text
+Grid → A* search → path
+```
 
 ## Quick start
 
-Clone this repository and enter its directory.
+```bash
+git clone https://github.com/JVP11/vector-pathfinding.git
+cd vector-pathfinding
+```
 
-Run: `python vector.py`.
+```bash
+python vector.py
+```
 
-## Scope
+## Expected behavior
 
-Entry point: `vector.py`. Uses Manhattan distance on a four-connected binary grid. Returns a shortest path or None.
+Grid cells with value 0 are free; cells with value 1 are obstacles. Coordinates use (row, column). No path returns None.
 
-## Status
+## Constraints & validation
 
-Initial prototype. Runtime validation and expanded tests are pending.
+Assumes a non-empty rectangular grid. No diagonal moves, dynamic obstacles or robot footprint modeling. Runtime validation is not yet recorded. Header graphics illustrate concepts, not measured outputs.
+
+## Next steps
+
+Add reproducible tests, measured performance and an independently reviewed demonstration before claiming production readiness.
+
+---
+
+[JVP / Engineering portfolio](https://github.com/JVP11)
