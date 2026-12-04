@@ -29,11 +29,19 @@ Grid cells with value 0 are free; cells with value 1 are obstacles. Coordinates 
 
 ## Constraints & validation
 
-Assumes a non-empty rectangular grid. No diagonal moves, dynamic obstacles or robot footprint modeling. Runtime validation is not yet recorded. Header graphics illustrate concepts, not measured outputs.
+Assumes a non-empty rectangular grid. No diagonal moves, dynamic obstacles or robot footprint modeling. See the verification section for automated checks; full runtime validation is not recorded. Header graphics illustrate concepts, not measured outputs.
+
+## Verification
+
+[![Verify](https://github.com/JVP11/vector-pathfinding/actions/workflows/verify.yml/badge.svg)](https://github.com/JVP11/vector-pathfinding/actions/workflows/verify.yml)
+
+Shortest path, unreachable goal, invalid goal and same-cell cases.
+
+Run locally: `python -m unittest discover -v`.
 
 ## Next steps
 
-Add reproducible tests, measured performance and an independently reviewed demonstration before claiming production readiness.
+Add measured performance and an independently reviewed demonstration before claiming production readiness.
 
 ---
 
